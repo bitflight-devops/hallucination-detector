@@ -13,6 +13,7 @@
 > **This project is retired.** It receives no fixes, releases, or support.
 >
 > - The Claude Code install command below fails, because this repository has no `.claude-plugin/marketplace.json`.
+> - If you installed it from the `jamie-bitflight-skills` marketplace, run `claude plugin uninstall hallucination-detector@jamie-bitflight-skills`. The plugin stops loading after that marketplace removes it.
 > - The detector matches wording. It does not check whether a claim is true.
 > - To build your own check in Claude Code, use a [prompt-based Stop hook](https://code.claude.com/docs/en/hooks).
 
