@@ -9,6 +9,14 @@
 [![npx skills](https://img.shields.io/badge/npx%20skills-install-black.svg)](https://github.com/vercel-labs/skills)
 [![GitHub issues](https://img.shields.io/github/issues/bitflight-devops/hallucination-detector)](https://github.com/bitflight-devops/hallucination-detector/issues)
 
+> [!WARNING]
+> **This project is retired.** It receives no fixes, releases, or support.
+>
+> - The Claude Code install command below fails, because this repository has no `.claude-plugin/marketplace.json`.
+> - If you installed it from the `jamie-bitflight-skills` marketplace, run `claude plugin uninstall hallucination-detector@jamie-bitflight-skills`. The plugin stops loading after that marketplace removes it.
+> - The detector matches wording. It does not check whether a claim is true.
+> - To build your own check in Claude Code, use a [prompt-based Stop hook](https://code.claude.com/docs/en/hooks).
+
 Prevents Claude from finishing tasks with speculation, unverified claims, or invented causality.
 
 ## Why Install This?
